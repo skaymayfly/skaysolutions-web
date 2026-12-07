@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" fill="none">
+<defs><filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="25"/><feDisplacementMap in="SourceGraphic" scale="1.0"/></filter></defs>
+<path d="M18 104c20-10 140-16 166-10 5 8 1 20-6 23-40 6-122 8-152 4-9-3-12-11-8-17z" fill="#CFE0FF"/>
+<g filter="url(#w)" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M30 30h40l12 12v50H30z" fill="#FFFDF8"/><path d="M70 30v12h12M40 54h30M40 62h30M40 70h20" /><path d="M88 64c12-6 22-6 34-2" stroke-dasharray="2 7"/><path d="M116 56l7 6-8 4" /><path d="M132 34h44a8 8 0 0 1 8 8v30a8 8 0 0 1-8 8h-26l-14 12V80h-4a8 8 0 0 1-8-8V42a8 8 0 0 1 8-8z" fill="#FFFDF8"/><circle cx="144" cy="57" r="4" fill="#2B73F3"/><circle cx="156" cy="57" r="4" fill="#2B73F3"/><circle cx="168" cy="57" r="4" fill="#2B73F3"/>
+</g>
+</svg>
